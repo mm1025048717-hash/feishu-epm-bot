@@ -1,0 +1,24 @@
+# Render 一键部署：连 GitHub 后自动识别此文件
+# 文档 https://docs.render.com/blueprint-spec
+services:
+  - type: web
+    name: feishu-epm-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: FEISHU_APP_ID
+        sync: false
+      - key: FEISHU_APP_SECRET
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: FEISHU_ENCRYPT_KEY
+        sync: false
+      - key: OPENAI_BASE_URL
+        sync: false
+      - key: OPENAI_MODEL
+        sync: false
+      - key: SKILL_DIR
+        sync: false

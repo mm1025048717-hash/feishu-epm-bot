@@ -1,0 +1,20 @@
+{
+  "name": "feishu-epm-bot",
+  "version": "1.0.0",
+  "description": "飞书机器人：调用 EPM+FP&A 经营推演技能",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.56.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "officeparser": "^5.2.2",
+    "openai": "^4.24.0",
+    "pdf-parse": "^1.1.4"
+  }
+}
