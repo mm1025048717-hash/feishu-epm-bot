@@ -1,0 +1,26 @@
+{
+  "name": "feishu-epm-bot",
+  "version": "1.0.0",
+  "description": "飞书里的 FP&A 推演小助手：经营推演、敏感性分析、联网日报、群消息总结",
+  "main": "index.js",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mm1025048717-hash/feishu-epm-bot.git"
+  },
+  "homepage": "https://github.com/mm1025048717-hash/feishu-epm-bot#readme",
+  "keywords": ["feishu", "lark", "bot", "epm", "fpa", "openai", "llm"],
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.56.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "officeparser": "^5.2.2",
+    "openai": "^4.24.0",
+    "pdf-parse": "^1.1.4"
+  }
+}
